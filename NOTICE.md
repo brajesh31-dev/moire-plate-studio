@@ -1,0 +1,2 @@
+# Original work and scope
+Moiré Plate Studio is fictional. Independent SVG plates, code and narrative were produced for this project. The public official Framer Creative2tudio listing informed broad editorial hierarchy only; no source, exact layout, text, media or fonts copied. No real optics, equipment, manufacturing, client, commercial service, audio, license grant, release or package publication.
