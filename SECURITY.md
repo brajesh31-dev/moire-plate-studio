@@ -1,0 +1,2 @@
+# Security
+Only allowlisted presets and bounded native controls enter the model. SVG uses namespace DOM elements with numeric attributes and text uses textContent. There are no runtime external requests, accounts, credentials, personal data forms, uploads or persistence. Report reproducible concerns through security reporting if available or a minimal issue without secrets; include commit, browser and synthetic settings. Pinned tests and scoped deployment permissions are used. No exhaustive security claim.
