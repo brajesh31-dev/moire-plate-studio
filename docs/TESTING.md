@@ -1,0 +1,4 @@
+# Verification
+Model fixture covers7 angles ×3 spacings ×3 offsets=63 geometry states with an independent implicit line/square-edge intersection oracle. Full visibility combinations yield252 states. Counts, unordered endpoints, lengths, normalized bounds and history are checked.
+Actual hosted browser reads grating k=0 SVG line endpoints at default oblique, orthogonal and stagger; verifies positive geometric length, computed stroke, partial group opacity and actual hidden states. It checks independent visibility, numeric receipts, draft isolation, keyboard/touch Apply, Undo/Reset, archive presets, original artwork, canonical routes, 404, no errors and no document overflow at 320/390/768/1440 across both motion preferences.
+Pinned Pages runs Node and Chromium before deploy. CodeQL scans JavaScript and Actions with full extractor opt-in. Hosted success requires the observed final workflow, not just source preparation.
