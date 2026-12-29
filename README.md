@@ -43,7 +43,11 @@ npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund pl
 CHROMIUM_PATH=/path/to/chrome npm run test:browser
 ```
 
-Actual hosted browser checks SVG endpoints and positive line length, computed stroke and opacity, actual visibility, numeric receipts, keyboard/touch, draft/apply/undo/reset, archive, page artwork, 404, overflow and errors at four widths in both motion preferences. Pages verifies before deployment; CodeQL scans JavaScript and Actions. Actual final hosted results must be observed independently.
+Actual hosted browser checks SVG endpoints and positive line length, computed stroke and opacity, actual visibility, numeric receipts, keyboard/touch, draft/apply/undo/reset, archive, page artwork, 404, overflow and errors at four widths in both motion preferences. Pages verifies before deployment; CodeQL scans JavaScript and Actions. The initial hosted results are recorded below.
 
 ## Provenance
 The public official Framer [Creative2tudio](https://www.framer.com/marketplace/templates/creative2tudio/) listing informed broad quiet editorial portfolio hierarchy only. Original graphics, text, layout and source are independently authored, without copied templates, media or fonts. No actual client, optical equipment, commercial service, audio, release, license grant or package distribution.
+
+## Verified deployment — 29 December 2026
+
+Exact initial commit `e2f40cd510c3653c21b68731cf4a4e0f1d164358` passed [Pages verification and deployment](https://github.com/brajesh31-dev/moire-plate-studio/actions/runs/52530558517) and [CodeQL](https://github.com/brajesh31-dev/moire-plate-studio/actions/runs/52530558922). A separate boundary-projection oracle verified 63 geometry configurations, 677 line segments and 252 visibility states with 8,691 comparisons. On the live site, default 15°/12/0 had 18 visible segments and length 1629.537. Orthogonal 90°/16/−6 had 15 segments, 1440.000 length and exact B k=0 endpoints (368,179) to (32,179). Hiding A left six segments; hiding both left zero. Undo and Reset restored the appropriate states. All four archive illustrations loaded and Stagger produced 26 segments with length 2015.997. See [test evidence](docs/TESTING.md).
