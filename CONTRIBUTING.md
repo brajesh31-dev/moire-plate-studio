@@ -1,0 +1,2 @@
+# Contributing
+Preserve independent synthetic geometry and fictional print scope. Do not import proprietary artwork, physical optics calibration or measurement claims. Model changes must preserve exact clipping and independent edge-intersection oracle; update actual SVG geometry fixture and visibility assertions. Keep native controls and text receipts. Run model and hosted-style browser tests before proposing changes. No release or license authority implied.
