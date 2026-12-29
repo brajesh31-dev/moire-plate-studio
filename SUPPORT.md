@@ -1,0 +1,2 @@
+# Support
+For discrepancies include the applied angle, spacing, offset, visible layers and expected versus observed coordinates or lengths. For layout include browser, viewport and motion preference. Search prior issues or use Discussions if enabled for conceptual questions. No private information, equipment data or actual measurements needed. This is a symbolic graphic experiment, not optical service.
