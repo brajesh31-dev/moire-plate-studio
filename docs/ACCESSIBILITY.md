@@ -1,0 +1,3 @@
+# Accessibility
+Native select, checkbox and button controls retain platform semantics. Draft status uses a status region. Applied geometry, visibility and numeric counts/length are separate text, so color is not the sole cue. The SVG has a descriptive accessible name; legend identifies both layers in words. Semantic header/nav, main, unique H1, footer and skip link support structure.
+Controls, overlay and receipt layouts adapt to narrow widths; reduced-motion disables smooth scrolling. Hosted tests use native keyboard and touch-capable contexts at four widths and both motion preferences. This is not comprehensive accessibility conformance.
